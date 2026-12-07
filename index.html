@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-c="meta.title">Nizk — equity research, without the noise</title>
+<meta name="description" data-c="meta.description" data-c-attr="content" content="Nizk brings company fundamentals, price data and analyst-grade write-ups into one clear workspace.">
+<meta name="theme-color" content="#07090d">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="nojs">This page loads its text with JavaScript. Please enable it to read the page.</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span class="brand-text">
+        <span class="brand-name" data-c="brand.name">Nizk</span>
+        <span class="brand-tagline" data-c="brand.tagline">Equity research, without the noise</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#platform" data-c="nav.links.0.label">Platform</a></li>
+        <li><a href="#how" data-c="nav.links.1.label">How it works</a></li>
+        <li><a href="#method" data-c="nav.links.2.label">Method</a></li>
+        <li><a href="#faq" data-c="nav.links.3.label">FAQ</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="#signup" data-c="nav.cta">Get early access</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" data-c="hero.eyebrow">Market research platform</span>
+        <h1 data-c="hero.title">Understand the market
+before you act.</h1>
+        <p class="hero-sub" data-c="hero.sub">Nizk puts company fundamentals, price history and analyst-grade write-ups in one workspace.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#signup" data-c="hero.primary">Get early access</a>
+          <a class="btn btn-ghost btn-lg" href="#how" data-c="hero.secondary">See how it works</a>
+        </div>
+
+        <ul class="hero-chips">
+          <li data-c="hero.chips.0">Company fundamentals</li>
+          <li data-c="hero.chips.1">Full write-ups</li>
+          <li data-c="hero.chips.2">Watchlists and alerts</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hv-card">
+          <div class="hv-head">
+            <span class="hv-ticker" data-c="hero.card.ticker">ACME</span>
+            <span class="hv-badge" data-c="hero.card.badge">Sample</span>
+          </div>
+          <p class="hv-name" data-c="hero.card.name">Acme Robotics Inc.</p>
+
+          <div class="hv-price">
+            <strong data-c="hero.card.price">$184.20</strong>
+            <span class="hv-change" data-c="hero.card.change">+2.4%</span>
+          </div>
+
+          <div class="hv-chart" aria-hidden="true">
+            <span class="hv-chart-label" data-c="hero.card.chartLabel">12 months</span>
+            <div class="hv-bars">
+              <i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:44%"></i>
+              <i style="--h:61%"></i><i style="--h:55%"></i><i style="--h:70%"></i>
+              <i style="--h:64%"></i><i style="--h:78%"></i><i style="--h:71%"></i>
+              <i style="--h:86%"></i><i style="--h:79%"></i><i class="is-now" style="--h:100%"></i>
+            </div>
+          </div>
+
+          <ul class="hv-rows">
+            <li>
+              <span data-c="hero.card.rows.0.label">Rating</span>
+              <b data-c="hero.card.rows.0.value">Overweight</b>
+            </li>
+            <li>
+              <span data-c="hero.card.rows.1.label">Fair value</span>
+              <b data-c="hero.card.rows.1.value">$210.00</b>
+            </li>
+            <li>
+              <span data-c="hero.card.rows.2.label">Next earnings</span>
+              <b data-c="hero.card.rows.2.value">12 Feb</b>
+            </li>
+          </ul>
+
+          <p class="hv-note" data-c="hero.card.note">Illustrative sample data, not a real quote.</p>
+        </div>
+
+        <div class="hv-toast">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          <span data-c="hero.toast">New note published</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="coverage" id="coverage">
+      <div class="wrap coverage-inner">
+        <span class="coverage-label" data-c="coverage.label">Coverage at launch</span>
+        <ul class="coverage-list">
+          <li data-c="coverage.items.0">US equities</li>
+          <li data-c="coverage.items.1">UK equities</li>
+          <li data-c="coverage.items.2">EU equities</li>
+          <li data-c="coverage.items.3">ETFs</li>
+          <li data-c="coverage.items.4">Indices</li>
+          <li data-c="coverage.items.5">Earnings calendar</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="platform">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-c="features.eyebrow">Platform</span>
+        <h2 data-c="features.title">Everything you need to form a view</h2>
+        <p data-c="features.sub">Four tools that replace the spreadsheet, the open tabs and the half-finished notes.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+          </span>
+          <h3 data-c="features.items.0.title">Deep-dive write-ups</h3>
+          <p data-c="features.items.0.text">The full thesis on a company: what drives the numbers and what breaks the story.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          </span>
+          <h3 data-c="features.items.1.title">Fundamentals that line up</h3>
+          <p data-c="features.items.1.text">Ten years of statements, ratios and estimates in one table.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8.5V20l-4 1v-7.5z"/></svg>
+          </span>
+          <h3 data-c="features.items.2.title">Screens and watchlists</h3>
+          <p data-c="features.items.2.text">Filter by valuation, growth or margin, then keep the names you follow in one list.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18M8 15h3"/></svg>
+          </span>
+          <h3 data-c="features.items.3.title">Earnings, tracked</h3>
+          <p data-c="features.items.3.text">A calendar of what reports next, then the three numbers that moved the stock.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section section-alt" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-c="how.eyebrow">How it works</span>
+        <h2 data-c="how.title">Three steps, no onboarding call</h2>
+        <p data-c="how.sub">From an empty account to a research workflow in about ten minutes.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3 data-c="how.steps.0.title">Create your account</h3>
+          <p data-c="how.steps.0.text">A name and an email. Nothing else, and no card to start reading.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3 data-c="how.steps.1.title">Choose your coverage</h3>
+          <p data-c="how.steps.1.text">Follow the sectors and tickers you care about, and build a watchlist.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3 data-c="how.steps.2.title">Read, then decide</h3>
+          <p data-c="how.steps.2.text">Each note shows the model, the risks and the disclosure.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ METHOD ============ -->
+  <section class="section" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-c="method.eyebrow">Method</span>
+        <h2 data-c="method.title">Research you can check</h2>
+        <p data-c="method.sub">Every note shows its work, so you can disagree with the reasoning instead of trusting a badge.</p>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-item">
+          <span class="method-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg>
+          </span>
+          <h3 data-c="method.items.0.title">Sources on the page</h3>
+          <p data-c="method.items.0.text">Each figure traces back to the filing, the transcript or the data provider.</p>
+        </article>
+
+        <article class="method-item">
+          <span class="method-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg>
+          </span>
+          <h3 data-c="method.items.1.title">No paid coverage</h3>
+          <p data-c="method.items.1.text">A company cannot buy a rating or a place on the coverage list.</p>
+        </article>
+
+        <article class="method-item">
+          <span class="method-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </span>
+          <h3 data-c="method.items.2.title">Calls stay on record</h3>
+          <p data-c="method.items.2.text">When a view changes, the old one stays visible next to the reason.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-c="faq.eyebrow">FAQ</span>
+        <h2 data-c="faq.title">Questions worth asking</h2>
+        <p data-c="faq.sub">If something is missing, the signup form below reaches a person.</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary><span data-c="faq.items.0.q">What does it cost?</span></summary>
+          <p data-c="faq.items.0.a">Pricing is not final. Early access accounts start on the free tier.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-c="faq.items.1.q">Which markets do you cover?</span></summary>
+          <p data-c="faq.items.1.a">US, UK and EU listed equities at launch, with ETFs next.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-c="faq.items.2.q">Where does the data come from?</span></summary>
+          <p data-c="faq.items.2.a">Licensed market data and company filings.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-c="faq.items.3.q">Is this investment advice?</span></summary>
+          <p data-c="faq.items.3.a">No. Nizk publishes research and analysis, and the decision stays yours.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-c="faq.items.4.q">Can I delete my account?</span></summary>
+          <p data-c="faq.items.4.a">Yes, from settings at any time.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNUP ============ -->
+  <section class="section signup" id="signup">
+    <div class="wrap signup-grid">
+      <div class="signup-copy">
+        <span class="eyebrow" data-c="signup.eyebrow">Early access</span>
+        <h2 data-c="signup.title">Get your invite</h2>
+        <p data-c="signup.sub">We open accounts in small batches so the research stays readable. Leave your name and email, and we send an invite with the first note.</p>
+        <p class="signup-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          <span data-c="signup.note">No card needed. One email when your invite is ready.</span>
+        </p>
+      </div>
+
+      <div class="form-card">
+        <form id="signupForm" novalidate>
+          <div class="field">
+            <label for="f-name" data-c="signup.nameLabel">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" data-c="signup.namePlaceholder" data-c-attr="placeholder" aria-describedby="err-name">
+            <p class="field-error" id="err-name" hidden data-c="signup.errors.name">Please write your name.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-email" data-c="signup.emailLabel">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" data-c="signup.emailPlaceholder" data-c-attr="placeholder" aria-describedby="err-email">
+            <p class="field-error" id="err-email" hidden data-c="signup.errors.email">Please write a valid email address.</p>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit" data-c="signup.submit">Request access</button>
+          <p class="form-privacy" data-c="signup.privacy">We use your email for your invite and nothing else.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite" tabindex="-1" hidden>
+          <span class="form-success-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <h3 data-c="signup.successTitle">You're on the list</h3>
+          <p>Thanks Mohamed, we saved your email.</p>
+          <button class="btn btn-ghost" type="button" id="formReset" data-c="signup.reset">Send another request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-text">
+          <span class="brand-name" data-c="brand.name">Nizk</span>
+        </span>
+      </a>
+      <p class="footer-tagline" data-c="footer.tagline">Equity research, without the noise.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-c="footer.cols.0.title">Product</h4>
+      <ul>
+        <li><a href="#platform" data-c="footer.cols.0.links.0.label">Platform</a></li>
+        <li><a href="#how" data-c="footer.cols.0.links.1.label">How it works</a></li>
+        <li><a href="#method" data-c="footer.cols.0.links.2.label">Method</a></li>
+        <li><a href="#faq" data-c="footer.cols.0.links.3.label">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-c="footer.cols.1.title">Company</h4>
+      <ul>
+        <li><a href="#top" data-c="footer.cols.1.links.0.label">About</a></li>
+        <li><a href="#signup" data-c="footer.cols.1.links.1.label">Contact</a></li>
+        <li><a href="#signup" data-c="footer.cols.1.links.2.label">Careers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-c="footer.cols.2.title">Legal</h4>
+      <ul>
+        <li><a href="#" data-c="footer.cols.2.links.0.label">Privacy</a></li>
+        <li><a href="#" data-c="footer.cols.2.links.1.label">Terms</a></li>
+        <li><a href="#" data-c="footer.cols.2.links.2.label">Disclosures</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p class="footer-disclaimer" data-c="footer.disclaimer">Nizk publishes research and analysis, not investment advice.</p>
+    <p class="footer-copy" data-c="footer.copyright">© 2026 Nizk. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
